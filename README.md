@@ -35,7 +35,7 @@ To compare against an earlier run locally, copy the earlier `<query>.json` files
 ## Weekly monitoring with GitHub Actions (free for public repos)
 
 1. Create your own copy of this repository (use this template or fork it).
-2. In the repository, open **Settings > Secrets and variables > Actions** and add a secret named `APIFY_TOKEN` with your Apify API token.
+2. In the repository, open **Settings > Secrets and variables > Actions** and add a secret named `APIFY_TOKEN` with your Apify API token. Until that secret is set, the scheduled workflow skips with a notice.
 3. Open the **Actions** tab, enable workflows, and run **Weekly monitor** once with **Run workflow**. That first run is the baseline.
 4. After that, the workflow runs every Monday at 12:17 UTC. Each run saves its JSON and CSV files as a workflow artifact (kept 90 days) and keeps the latest results in the Actions cache so the next run can diff against them.
 
